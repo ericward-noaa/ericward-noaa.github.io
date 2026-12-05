@@ -7,15 +7,17 @@ author_profile: true
 <!-- This page is generated from files/myCV.bib by files/build_publications.R.
      Edit the .bib file rather than this page; changes here will be overwritten. -->
 
+0. Wang, T., C. Watson, **E.J. Ward**, M. Shipley, M.C. Melnychuk, J. Roberts, A.E. Punt, and R. Hilborn. 2026. Estimating species abundance trends with spatial synchrony and a global pinniped abundance database. *Conservation Biology*, e70430. [link](https://doi.org/10.1111/cobi.70430)
+
 0. Ford, M.J., **E.J. Ward**, M. Kardos, K.M. Parsons, C. Emmons, and M.B. Hanson. 2026. Perspective: the future of the southern resident killer whales depends on interactions with other killer whale populations. *Ecology and Evolution*, 16:e73205. [link](https://doi.org/10.1002/ece3.73205)
 
 0. Ferriss, B.E., B.M. Connors, L.G. Crozier, S.C. Anderson, J.L. Boldt, W. Cheng, A.M. Edwards, C. Freshwater, V. Gertseva, D.D. Huff, M.E. Hunsicker, M.G. Jacox, J. King, K.L. Oken, M.A. Peña, L.A. Rogers, C.N. Rooper, T. Ross, A. Sastri, P.D. Spencer, W.W. Strasburger, and **E.J. Ward**. 2026. Leveraging transboundary science to support northeast pacific fisheries and protected species management. *ICES Journal of Marine Science*, 83:fsag019. [link](https://doi.org/10.1093/icesjms/fsag019)
 
-0. Krueger, K.L., D. Auerbach, **E.J. Ward**, J.H. Anderson, R.E. Bilby, T. Quinn, E.R. Pittman, W. Dezan, W.J. Ehinger, M.L. McHenry, J.S. Lamperth, and M.N.C. Litz. 2026. Fish habitat restoration and interannual variability in intensively monitored watersheds. *Frontiers in Ecology and Evolution*, Volume 14 - 2026:. [link](https://doi.org/10.3389/fevo.2026.1745980)
+0. Krueger, K.L., D. Auerbach, **E.J. Ward**, J.H. Anderson, R.E. Bilby, T. Quinn, E.R. Pittman, W. Dezan, W.J. Ehinger, M.L. McHenry, J.S. Lamperth, and M.N.C. Litz. 2026. Fish habitat restoration and interannual variability in intensively monitored watersheds. *Frontiers in Ecology and Evolution*, Volume 14 - 2026. [link](https://doi.org/10.3389/fevo.2026.1745980)
 
 0. Liu, O.R., A.O. Shelton, A. Ramón-Laca, K.M. Nichols, **E.J. Ward**, E.M. Phillips, J.E. Zamon, A. Wells, and R.P. Kelly. 2026. Mapping the marine distribution of eulachon (thaleichthys pacificus) in the northeast pacific using environmental dna. *Communications Biology*, 9:465. [link](https://doi.org/10.1038/s42003-026-09733-5)
 
-0. Maioli, F., P.D.v. Denderen, M. Lindmark, M. Montanyès, **E.J. Ward**, S.C. Anderson, and M. Lindegren. 2026. Thermal niche warming is more consistent than range shifts in marine species under climate change. *bioRxiv*, :. [link](https://doi.org/10.64898/2026.02.18.706571)
+0. Maioli, F., P.D.v. Denderen, M. Lindmark, M. Montanyès, **E.J. Ward**, S.C. Anderson, and M. Lindegren. 2026. Thermal niche warming is more consistent than range shifts in marine species under climate change. *bioRxiv*. [link](https://doi.org/10.64898/2026.02.18.706571)
 
 0. Vihtakari, M., M. Aune, K.M. Assmann, D. Howell, E.H. Hallfredsson, and **E.J. Ward**. 2026. Demersal distribution and fisheries independent trends of beaked and golden redfish in the barents and norwegian seas. *ICES Journal of Marine Science*, 83:fsag009. [link](https://doi.org/10.1093/icesjms/fsag009)
 
@@ -49,7 +51,7 @@ author_profile: true
 
 0. **Ward, E.J.**, S.C. Anderson, L.A.K. Barnett, P.A. English, H.M. Berger, C.J.C. Commander, T.E. Essington, C.J. Harvey, M.E. Hunsicker, M.G. Jacox, K.F. Johnson, S. Large, O.R. Liu, K.E. Richerson, J.F. Samhouri, S.A. Siedlecki, A.O. Shelton, K.A. Somers, and J.T. Watson. 2024. Win, lose, or draw: evaluating dynamic thermal niches of northeast pacific groundfish. *PLOS Climate*, 3:1-19. [link](https://doi.org/10.1371/journal.pclm.0000454)
 
-0. **Ward, E.J.**, and R.S. Waples. 2024. Potential benefits and challenges of quantifying pseudoreplication in genomic data with entropy statistics. *Entropy*, 26:. [link](https://doi.org/10.3390/e26090805)
+0. **Ward, E.J.**, and R.S. Waples. 2024. Potential benefits and challenges of quantifying pseudoreplication in genomic data with entropy statistics. *Entropy*, 26. [link](https://doi.org/10.3390/e26090805)
 
 0. May, S.A., K.R. Shedd, K.M. Gruenthal, J.J. Hard, W.D. Templin, C.D. Waters, M.D. Adkison, **E.J. Ward**, C. Habicht, L.I. Wilson, A.C. Wertheimer, and P.A.H. Westley. 2024. Salmon hatchery strays can demographically boost wild populations at the cost of diversity: quantitative genetic modelling of alaska pink salmon. *Royal Society Open Science*, 11:240455. [link](https://doi.org/10.1098/rsos.240455)
 
@@ -63,7 +65,7 @@ author_profile: true
 
 0. Schwoerer, T., K. Berry, D.G. Dugan, D.C. Finnoff, M. Mayo, J. Ohlberger, and **E.J. Ward**. 2023. Fish or not fish—fisheries participation and harvest diversification under economic and ecological change. *Marine Policy*, 157:105833. [link](https://doi.org/10.1016/j.marpol.2023.105833)
 
-0. Davies, S.C., P.L. Thompson, C. Gomez, J. Nephin, A. Knudby, A.E. Park, S.K. Friesen, L.J. Pollock, E.M. Rubidge, S.C. Anderson, J.C. Iacarella, D.A. Lyons, A. MacDonald, A. McMillan, **E.J. Ward**, A.M. Holdsworth, N. Swart, J. Price, and K.L. Hunter. 2023. Addressing uncertainty when projecting marine species distributions under climate change. *Ecography*, :e06731. [link](https://doi.org/10.1111/ecog.06731)
+0. Davies, S.C., P.L. Thompson, C. Gomez, J. Nephin, A. Knudby, A.E. Park, S.K. Friesen, L.J. Pollock, E.M. Rubidge, S.C. Anderson, J.C. Iacarella, D.A. Lyons, A. MacDonald, A. McMillan, **E.J. Ward**, A.M. Holdsworth, N. Swart, J. Price, and K.L. Hunter. 2023. Addressing uncertainty when projecting marine species distributions under climate change. *Ecography*, e06731. [link](https://doi.org/10.1111/ecog.06731)
 
 0. Jensen, A.J., R.P. Kelly, W.H. Satterthwaite, **E.J. Ward**, P. Moran, and A.O. Shelton. 2023. Modeling ocean distributions and abundances of natural- and hatchery-origin chinook salmon stocks with integrated genetic and tagging data. *PeerJ*, 11:e16487. [link](https://doi.org/10.7717/peerj.16487)
 
@@ -81,7 +83,7 @@ author_profile: true
 
 0. Buckner, J.H., W.H. Satterthwaite, B.W. Nelson, and **E.J. Ward**. 2023. Interactions between life history and the environment on changing growth rates of chinook salmon. *Canadian Journal of Fisheries and Aquatic Sciences*, 80:648-662. [link](https://doi.org/10.1139/cjfas-2022-0116)
 
-0. Kardos, M., Y. Zhang, K.M. Parsons, Y. A, H. Kang, X. Xu, X. Liu, C.O. Matkin, P. Zhang, **E.J. Ward**, M.B. Hanson, C. Emmons, M.J. Ford, G. Fan, and S. Li. 2023. Inbreeding depression explains killer whale population dynamics. *Nature Ecology \& Evolution*, :1--12. [link](https://doi.org/10.1038/s41559-023-01995-0)
+0. Kardos, M., Y. Zhang, K.M. Parsons, Y. A, H. Kang, X. Xu, X. Liu, C.O. Matkin, P. Zhang, **E.J. Ward**, M.B. Hanson, C. Emmons, M.J. Ford, G. Fan, and S. Li. 2023. Inbreeding depression explains killer whale population dynamics. *Nature Ecology \& Evolution*, 1--12. [link](https://doi.org/10.1038/s41559-023-01995-0)
 
 0. May, S.A., J.J. Hard, M.J. Ford, K.A. Naish, and **E.J. Ward**. 2023. Assortative mating for reproductive timing affects population recruitment and resilience in a quantitative genetic model. *Evolutionary Applications*, 16:657-672. [link](https://doi.org/10.1111/eva.13524)
 
@@ -101,23 +103,23 @@ author_profile: true
 
 0. English, P., **E.J. Ward**, C.N. Rooper, R.E. Forrest, L.A. Rogers, K.L. Hunter, A.M. Edwards, B.M. Connors, and S.C. Anderson. 2022. Contrasting climate velocity impacts in warm and cool locations show that effects of marine warming are worse in already warmer temperate waters. *Fish and Fisheries*, 23:239-255. [link](https://doi.org/10.32942/osf.io/b87ng)
 
-0. Essington, T.E., S.C. Anderson, L.A. Barnett, H.M. Berger, S.A. Siedlecki, and **E.J. Ward**. 2022. Advancing statistical models to reveal the effect of dissolved oxygen on the spatial distribution of marine taxa using thresholds and a physiologically based index. *Ecography*, e06249:. [link](https://doi.org/doi.org/10.1111/ecog.06249)
+0. Essington, T.E., S.C. Anderson, L.A. Barnett, H.M. Berger, S.A. Siedlecki, and **E.J. Ward**. 2022. Advancing statistical models to reveal the effect of dissolved oxygen on the spatial distribution of marine taxa using thresholds and a physiologically based index. *Ecography*, e06249. [link](https://doi.org/doi.org/10.1111/ecog.06249)
 
-0. Feddern, M.L., G.W. Holtgrieve, and **E.J. Ward**. 2022. Delayed trophic response of a marine predator to ocean condition and prey availability during the past century. *Ecology*, e3865:. [link](https://doi.org/doi: 10.1002/ecy.3865)
+0. Feddern, M.L., G.W. Holtgrieve, and **E.J. Ward**. 2022. Delayed trophic response of a marine predator to ocean condition and prey availability during the past century. *Ecology*, e3865. [link](https://doi.org/doi: 10.1002/ecy.3865)
 
-0. Jensen, A.J., R.P. Kelly, E.C. Anderson, W.H. Satterthwaite, A.O. Shelton, and **E.J. Ward**. 2022. Introducing zoid: a mixture model and R package for modeling proportional data with zeros and ones in ecology. *Ecology*, e3804:. [link](https://doi.org/10.1002/ecy.3804)
+0. Jensen, A.J., R.P. Kelly, E.C. Anderson, W.H. Satterthwaite, A.O. Shelton, and **E.J. Ward**. 2022. Introducing zoid: a mixture model and R package for modeling proportional data with zeros and ones in ecology. *Ecology*, e3804. [link](https://doi.org/10.1002/ecy.3804)
 
 0. **Ward, E.J.**, S. Anderson, M. Hunsicker, and M. Litzow. 2022. Smoothed dynamic factor analysis for identifying trends in multivariate time series. *Methods in Ecology and Evolution*, 13:908--918. [link](https://doi.org/10.1111/2041-210X.13788)
 
 0. Hunsicker, M., **E.J. Ward**, M. Litzow, S. Anderson, C. Harvey, J. Field, J. Gao, M. Jacox, S. Melin, A. Thompson, and P. Warzybok. 2022. Tracking and forecasting community responses to climate perturbations in the california current ecosystem. *PLOS Climate*, 1:e0000014. [link](https://doi.org/10.1371/journal.pclm.0000014)
 
-0. Commander, C., L.B. Barnett, **E.J. Ward**, S.C. Anderson, and T.E. Essington. 2022. The shadow model: how and why small choices in dynamic species distribution models affect predictions. *PeerJ*, :PeerJ 10:e12783. [link](https://doi.org/10.7717/peerj.12783)
+0. Commander, C., L.B. Barnett, **E.J. Ward**, S.C. Anderson, and T.E. Essington. 2022. The shadow model: how and why small choices in dynamic species distribution models affect predictions. *PeerJ*, PeerJ 10:e12783. [link](https://doi.org/10.7717/peerj.12783)
 
 0. Schwoerer, T., R. Dial, J. Little, A. Martin, J. Morton, J. Schmidt, and **E.J. Ward**. 2022. Flight
 plan for the future: floatplane pilots and researchers team up to predict invasive species dispersal in Alaska. *Biological Invasions*, 24:1229--1245. [link](https://doi.org/10.1007/s10530-021-02712-3)
 
 0. Scheuerell, M., **E.J. Ward**, and S.L. Katz. 2021. Using replicate sampling and informative
-priors to improve estimates of species interaction strengths from time series data. *Limnology and Oceanography Letters*, :. 
+priors to improve estimates of species interaction strengths from time series data. *Limnology and Oceanography Letters*. 
 
 0. Jannot, J.E., **E.J. Ward**, K.A. Somers, B.E. Feist, T.P. Good, D. Lawson, and J.V. Carretta. 2021. Using Bayesian models to estimate humpback whale entanglements in the United States west coast sablefish pot fishery. *Frontiers in Marine Science*, 8:1595. [link](https://doi.org/10.3389/fmars.2021.775187)
 
@@ -209,7 +211,7 @@ caretta) using an integrated mixed-effect model. *Marine Ecology Progress Series
 
 0. Boyd, C., D.P. DeMaster, R.S. Waples, **E.J. Ward**, and B.L. Taylor. 2017. Consistent extinction risk assessment under the U.S. Endangered Species Act. *Conservation Letters*, 10:328--336. [link](https://doi.org/10.1111/conl.12269)
 
-0. Hussey, N.E., J.D. DiBattista, J.W. Moore, **E.J. Ward**, A.T. Fisk, S. Kessel, T.L. Guttridge, K.A. Feldheim, B.R. Franks, S.H. Gruber, O.C. Weideli, and D.D. Chapman. 2017. Risky business for a juvenile marine predator? Testing the influence of foraging strategies on size and growth rate under natural conditions. *Proceedings. Biological Sciences*, 284:. [link](https://doi.org/10.1098/rspb.2017.0166)
+0. Hussey, N.E., J.D. DiBattista, J.W. Moore, **E.J. Ward**, A.T. Fisk, S. Kessel, T.L. Guttridge, K.A. Feldheim, B.R. Franks, S.H. Gruber, O.C. Weideli, and D.D. Chapman. 2017. Risky business for a juvenile marine predator? Testing the influence of foraging strategies on size and growth rate under natural conditions. *Proceedings. Biological Sciences*, 284. [link](https://doi.org/10.1098/rspb.2017.0166)
 
 0. **Ward, E.J.**, M. Adkison, J. Couture, S.C. Dressel, M.A. Litzow, S. Moffitt, T.H. Neher, J. Trochta, and R. Brenner. 2017. Evaluating signals of oil spill impacts, climate, and species interactions in Pacific herring and Pacific salmon populations in Prince William Sound and Copper River, Alaska. *PLOS ONE*, 12:e0172898. [link](https://doi.org/10.1371/journal.pone.0172898)
 
@@ -229,7 +231,7 @@ caretta) using an integrated mixed-effect model. *Marine Ecology Progress Series
 
 0. **Ward, E.J.**, M.E. Dahlheim, J.M. Waite, C.K. Emmons, K.N. Marshall, B.E. Chasco, and K.C. Balcomb. 2016. Long-distance migration of prey synchronizes demographic rates of top predators across broad spatial scales. *Ecosphere*, 7:e01276. [link](https://doi.org/10.1002/ecs2.1276)
 
-0. Armstrong, J.B., **E.J. Ward**, D.E. Schindler, and P.J. Lisi. 2016. Adaptive capacity at the northern front: sockeye salmon behaviourally thermoregulate during novel exposure to warm temperatures. *Conservation Physiology*, 4:. [link](https://doi.org/10.1093/conphys/cow039)
+0. Armstrong, J.B., **E.J. Ward**, D.E. Schindler, and P.J. Lisi. 2016. Adaptive capacity at the northern front: sockeye salmon behaviourally thermoregulate during novel exposure to warm temperatures. *Conservation Physiology*, 4. [link](https://doi.org/10.1093/conphys/cow039)
 
 0. Marshall, K.N., A.C. Stier, J.F. Samhouri, R.P. Kelly, and **E.J. Ward**. 2016. Conservation challenges of predator recovery. *Conservation Letters*, 9:70--78. [link](https://doi.org/10.1111/conl.12186)
 

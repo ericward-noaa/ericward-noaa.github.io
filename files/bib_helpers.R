@@ -102,6 +102,16 @@ parse_title = function(s) {
 }
 
 
+# ", volume:pages" -- dropping whichever part is missing (e.g. online-first papers)
+vol_pages = function(entry) {
+  v = if (is.null(entry$volume)) "" else entry$volume
+  p = if (is.null(entry$pages)) "" else entry$pages
+  if (v != "" && p != "") return(paste0(", ", v, ":", p))
+  if (v != "") return(paste0(", ", v))
+  if (p != "") return(paste0(", ", p))
+  ""
+}
+
 # Format entry n of a sorted bib as a markdown reference (no number prefix).
 format_ref = function(biblio, n) {
   author_str = parse_authors(biblio[[n]]$author)
@@ -115,6 +125,5 @@ format_ref = function(biblio, n) {
   if(author_str == "**Ward, E.J.**") author_per = "**Ward, E.J. **"
   paste0(author_per,
     biblio[[n]]$year, ". ", title_str, ". ",
-    "*", biblio[[n]]$journal, "*, ", biblio[[n]]$volume, ":",
-    biblio[[n]]$pages, ". ", doi_str)
+    "*", biblio[[n]]$journal, "*", vol_pages(biblio[[n]]), ". ", doi_str)
 }

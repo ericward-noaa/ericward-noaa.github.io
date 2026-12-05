@@ -28,3 +28,15 @@ refs = gsub("**Ward, E.J. **", "**Ward, E.J.** ", refs, fixed = TRUE)
 writeLines(c(header, paste(refs, collapse = "\n\n"), '{: reversed="reversed"}'),
            "../_pages/publications.md", useBytes = TRUE)
 cat("Wrote", length(refs), "publications to _pages/publications.md\n")
+
+# Flag .bib entries that RefManageR skipped (e.g. missing year or journal),
+# so they show up as warnings on the GitHub Actions run instead of vanishing.
+bib_text = readLines("myCV.bib", warn = FALSE, encoding = "UTF-8")
+all_keys = trimws(sub("^\\s*@\\w+\\s*\\{\\s*([^,]+),.*$", "\\1",
+                      grep("^\\s*@\\w+\\s*\\{", bib_text, value = TRUE)))
+skipped = setdiff(all_keys, names(biblio))
+for (k in skipped) {
+  msg = paste0("Entry '", k, "' in myCV.bib was skipped (usually a missing year, journal, ",
+               "or author field) and is not on the CV or Publications page.")
+  cat("::warning title=Publication skipped::", msg, "\n", sep = "")
+}
